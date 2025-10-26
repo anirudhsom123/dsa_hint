@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Hint Coach",
+  "version": "1.0",
+  "description": "Scrapes DSA problems for conceptual, non-spoiler hints using Gemini.",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://leetcode.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' https://cdn.tailwindcss.com; object-src 'self'; connect-src https://generativelanguage.googleapis.com"
+  }
+}
